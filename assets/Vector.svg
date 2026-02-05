@@ -1,0 +1,16 @@
+<svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.91859 6.13998C5.1432 3.85483 5.93812 1.24741 6.37367 0.208343C6.43226 0.0716238 6.27601 -0.0572825 6.15297 0.0267019C5.38929 0.546233 3.82484 1.76889 3.09633 3.48959C2.11 5.81576 2.18031 6.95444 2.76429 8.34506C3.11586 9.18295 2.70765 9.36069 2.50258 9.39194C2.30336 9.42319 2.11976 9.29037 1.97328 9.1517C1.55187 8.74713 1.25157 8.2331 1.10609 7.66733C1.07484 7.54623 0.916637 7.51303 0.844372 7.61264C0.297497 8.3685 0.0142937 9.58139 0.000621874 10.4388C-0.0423469 13.0892 2.14711 15.2376 4.79554 15.2376C8.13343 15.2376 10.5651 11.5462 8.64711 8.4603C8.09047 7.56186 7.56703 6.97397 6.91859 6.13998Z" fill="url(#paint0_radial_1_52)"/>
+<defs>
+<radialGradient id="paint0_radial_1_52" cx="0" cy="0" r="1" gradientTransform="matrix(-0.1457 14.4243 10.8554 0.109636 4.97913 1.57717)" gradientUnits="userSpaceOnUse">
+<stop offset="0.214" stop-color="#FFF176"/>
+<stop offset="0.328" stop-color="#FFF27D"/>
+<stop offset="0.487" stop-color="#FFF48F"/>
+<stop offset="0.672" stop-color="#FFF7AD"/>
+<stop offset="0.793" stop-color="#FFF9C4"/>
+<stop offset="0.822" stop-color="#FFF8BD" stop-opacity="0.804"/>
+<stop offset="0.863" stop-color="#FFF6AB" stop-opacity="0.529"/>
+<stop offset="0.91" stop-color="#FFF38D" stop-opacity="0.209"/>
+<stop offset="0.941" stop-color="#FFF176" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
