@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: system-ui,-apple-system, BlinkMacsystemFont,"Segoe UI",sans-serif;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    line-height: 1.6;
+}
+.site-header{
+    width: 100%;
+}
+.top-banner{
+    background-color: #f57c00;
+    padding: 1rem;
+}
+.banner-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    text-align: center;
+}
+.banner-content img{
+    width: 2rem;
+    height: 2rem;
+    
+}
+.banner-content h2{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+.nav{
+    padding: 0.8rem 0;
+}
+.nav-list{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.4rem;
+}
+.nav a{
+    text-decoration: none;
+    font-size: 0.85rem;
+    color: #bdbdbd;
+}
+.nav a.active{
+    background-color: #ff7a18;
+    color: #000000;
+    padding: 0.25rem 0.7rem;
+    border-radius: 0.4rem;
+}
+.hero{
+    position: relative;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+.hero h1{
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+}
+.hero p{
+    font-size: 0.85rem;
+    color: #cfcfcf;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+}
+.card{
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 0.6rem;
+    border-top: 3px solid #ff7a18;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.card-title{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.card-title img{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.card h3{
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+.card p{
+    font-size: 0.8rem;
+    color: #555555;
+}
+.footer{
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.75rem;
+    color: #9e9e9e;
+}
+@media(min-width: 768px){
+    .banner-content h2{
+        font-size: 1.2rem;
+    }
+}
+.banner-content p{
+    font-size: 0.85rem;
+}
+.hero h1{
+    font-size: 2rem;
+}
+.cards{
+    grid-template-columns: repeat(2,1fr);
+    padding: 2rem;
+}
+@media(min-width:1024px){
+    .cards{
+        grid-template-columns: repeat(3,1fr);
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}
+.hero{
+    padding: 3rem 1rem;
+}
